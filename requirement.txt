@@ -1,0 +1,8 @@
+streamlit
+pytrends
+pandas
+numpy
+matplotlib
+plotly
+seaborn
+wordcloud
